@@ -8,7 +8,7 @@
 # Contributor: cdhotfire <cdhotfire@gmail.com>
 
 pkgname=python-eyed3
-pkgver=0.9.10
+pkgver=0.9.11
 pkgrel=1
 pkgdesc="A Python module and program for processing information about mp3 files"
 arch=(x86_64 armv7h aarch64)
@@ -28,7 +28,7 @@ checkdepends=(
 )
 source=("eyed3-${pkgver}.tar.gz::https://github.com/nicfit/eyeD3/archive/refs/tags/v${pkgver}.tar.gz"
         'https://eyed3.nicfit.net/releases/eyeD3-test-data.tgz')
-sha256sums=('b38d98208160fce9f22007df04b6f7a6f08e340f959a945b8e601f161986c898'
+sha256sums=('c719e41d4167e15d608b215d184f99c2848fcf3db9a33b717f8aa31110c6937b'
             'b7cd2fe8d7114f597dbe1e06c11587af566cf92f640cef9af6408a824face37f')
 options=(!emptydirs)
 
